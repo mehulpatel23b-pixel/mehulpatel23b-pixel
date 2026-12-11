@@ -16,6 +16,7 @@ evidence, and prints the exact change that closes it.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mehulpatel23b-pixel&color=39d353&style=flat-square&label=profile+views" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/mehulpatel23b-pixel?style=flat-square&labelColor=0d1117&color=39d353&label=followers" alt="followers" />
   <img src="https://img.shields.io/badge/based%20in-India-0d1117?style=flat-square&logo=googlemaps&logoColor=39d353" alt="based in India" />
   <img src="https://img.shields.io/badge/approach-offline%20first-0d1117?style=flat-square" alt="offline first" />
   <img src="https://img.shields.io/badge/runtime%20dependencies-zero-0d1117?style=flat-square" alt="zero runtime dependencies" />
@@ -44,30 +45,16 @@ Plus autonomous multi-agent security crews for triage, threat modeling and patch
 
 ## ▸ Featured work
 
-<p align="center">
-  <a href="https://github.com/mehulpatel23b-pixel/escalens">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mehulpatel23b-pixel&repo=escalens&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=C9D1D9" alt="escalens" />
-  </a>
-  <a href="https://github.com/mehulpatel23b-pixel/trailtriage">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mehulpatel23b-pixel&repo=trailtriage&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=C9D1D9" alt="trailtriage" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/mehulpatel23b-pixel/mcpseal">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mehulpatel23b-pixel&repo=mcpseal&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=C9D1D9" alt="mcpseal" />
-  </a>
-  <a href="https://github.com/mehulpatel23b-pixel/wfshield">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mehulpatel23b-pixel&repo=wfshield&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=C9D1D9" alt="wfshield" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/mehulpatel23b-pixel/sshsurface">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mehulpatel23b-pixel&repo=sshsurface&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=C9D1D9" alt="sshsurface" />
-  </a>
-  <a href="https://github.com/mehulpatel23b-pixel/packetlens">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mehulpatel23b-pixel&repo=packetlens&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=C9D1D9" alt="packetlens" />
-  </a>
-</p>
+| Tool | What it proves | Stars |
+| :-- | :-- | :-- |
+| **[escalens](https://github.com/mehulpatel23b-pixel/escalens)** | 31 AWS IAM escalation primitives, ranked by what each one unlocks, with evidence and the fix. | <img src="https://img.shields.io/github/stars/mehulpatel23b-pixel/escalens?style=flat-square&labelColor=0d1117&color=39d353" alt="escalens stars" /> |
+| **[trailtriage](https://github.com/mehulpatel23b-pixel/trailtriage)** | CloudTrail identity attacks: 12 signal rules plus 4 chain rules that correlate across principals. | <img src="https://img.shields.io/github/stars/mehulpatel23b-pixel/trailtriage?style=flat-square&labelColor=0d1117&color=39d353" alt="trailtriage stars" /> |
+| **[mcpseal](https://github.com/mehulpatel23b-pixel/mcpseal)** | 16 rules over MCP server config: hardcoded secrets, unpinned packages, shell wrappers, broad roots. | <img src="https://img.shields.io/github/stars/mehulpatel23b-pixel/mcpseal?style=flat-square&labelColor=0d1117&color=39d353" alt="mcpseal stars" /> |
+| **[wfshield](https://github.com/mehulpatel23b-pixel/wfshield)** | GitHub Actions auditor: unpinned actions, write-all tokens, fork checkouts, shell injection. | <img src="https://img.shields.io/github/stars/mehulpatel23b-pixel/wfshield?style=flat-square&labelColor=0d1117&color=39d353" alt="wfshield stars" /> |
+| **[sshsurface](https://github.com/mehulpatel23b-pixel/sshsurface)** | The sshd_config sshd would actually apply, graded into 24 findings with scope and exact fix. | <img src="https://img.shields.io/github/stars/mehulpatel23b-pixel/sshsurface?style=flat-square&labelColor=0d1117&color=39d353" alt="sshsurface stars" /> |
+| **[packetlens](https://github.com/mehulpatel23b-pixel/packetlens)** | pcap triage in one command: conversations, DNS and HTTP hints, port scans, C2 beacons. | <img src="https://img.shields.io/github/stars/mehulpatel23b-pixel/packetlens?style=flat-square&labelColor=0d1117&color=39d353" alt="packetlens stars" /> |
+
+All of them run offline against files you already have, print JSON for a pipeline and exit non-zero on a finding.
 
 ---
 
@@ -133,16 +120,12 @@ A finding you cannot explain is a finding nobody fixes. So each result looks lik
 ## ▸ Signal
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mehulpatel23b-pixel&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehulpatel23b-pixel&layout=compact&theme=github_dark&hide_border=true&langs_count=8&bg_color=0D1117&title_color=39D353&text_color=C9D1D9" alt="Top languages" />
+  <img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mehulpatel23b-pixel&theme=github_dark" alt="Commits, pull requests, issues and stars" />
+  <img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mehulpatel23b-pixel&theme=github_dark" alt="Most commit language" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mehulpatel23b-pixel&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakNum=39D353&sideNums=39D353&currStreakLabel=39D353&sideLabels=C9D1D9&dates=C9D1D9" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mehulpatel23b-pixel&bg_color=0D1117&color=C9D1D9&line=39D353&point=39D353&area=true&hide_border=true&title_color=39D353" alt="Contribution graph" />
 </p>
 
 ---
@@ -150,16 +133,12 @@ A finding you cannot explain is a finding nobody fixes. So each result looks lik
 ## ▸ Contribution depth
 
 <p align="center">
-  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mehulpatel23b-pixel&theme=github_dark" alt="Profile details: contributions, repos, tenure" />
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mehulpatel23b-pixel&theme=github_dark" alt="Contributions, public repos and tenure" />
 </p>
 
 <p align="center">
   <img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mehulpatel23b-pixel&theme=github_dark" alt="Repos per language" />
-  <img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mehulpatel23b-pixel&theme=github_dark" alt="Most commit language" />
-</p>
-
-<p align="center">
-  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mehulpatel23b-pixel&theme=github_dark&utcOffset=5.5" alt="Productive time of day, IST" />
+  <img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mehulpatel23b-pixel&theme=github_dark&utcOffset=5.5" alt="Productive time of day, IST" />
 </p>
 
 ---
