@@ -147,6 +147,24 @@ A finding you cannot explain is a finding nobody fixes. So each result looks lik
 
 ---
 
+## ▸ Contribution depth
+
+<p align="center">
+  <img width="72%" src="https://raw.githubusercontent.com/mehulpatel23b-pixel/mehulpatel23b-pixel/main/profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/mehulpatel23b-pixel/mehulpatel23b-pixel/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" />
+  <img width="49%" src="https://raw.githubusercontent.com/mehulpatel23b-pixel/mehulpatel23b-pixel/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://raw.githubusercontent.com/mehulpatel23b-pixel/mehulpatel23b-pixel/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" />
+  <img width="49%" src="https://raw.githubusercontent.com/mehulpatel23b-pixel/mehulpatel23b-pixel/main/profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time" />
+</p>
+
+---
+
 ## ▸ Phishing triage suite
 
 A reported phish moves through five questions. There is a tool for each, and all of them run offline.
