@@ -1,53 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="486" viewBox="0 0 880 486" role="img" aria-label="Ethics model: read-only, no exploit code, no credential harvesting, authorised scope, findings stay local">
-<rect width="880" height="486" rx="14" fill="#0D1117"/>
-<rect x="0.5" y="0.5" width="879" height="485" rx="14" fill="none" stroke="#21262D"/>
-<text x="26" y="42" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#E6EDF3">Ethics model</text>
-<text x="26" y="65" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8B949E">what every tool in this profile does, and what it refuses to do</text>
-<circle cx="684" cy="38" r="5" fill="#39D353"/>
-<circle cx="720" cy="38" r="5" fill="#58A6FF"/>
-<circle cx="756" cy="38" r="5" fill="#F778BA"/>
-<circle cx="792" cy="38" r="5" fill="#FFA657"/>
-<circle cx="828" cy="38" r="5" fill="#D2A8FF"/>
-<rect x="24" y="88" width="832" height="54" rx="11" fill="#161B22" stroke="#21262D"/>
-<rect x="24" y="88" width="4.5" height="54" rx="2.25" fill="#39D353"/>
-<circle cx="64" cy="115" r="14" fill="#39D353" fill-opacity="0.13"/>
-<g transform="translate(64,115)" stroke="#39D353" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0,-9.5 L8,-6 L8,0.5 C8,5.8 3.6,9 0,10.4 C-3.6,9 -8,5.8 -8,0.5 L-8,-6 Z"/><path d="M-3.4,0.6 L-1,3.2 L3.6,-2.6"/></g>
-<text x="90" y="112" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#E6EDF3">Read-only by design</text>
-<text x="90" y="130" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="12" fill="#8B949E">Parses config and logs. Never sends a packet or opens a session.</text>
-<rect x="785.6" y="106" width="62.400000000000006" height="18" rx="9" fill="#39D353" fill-opacity="0.14"/>
-<text x="816.8" y="118.6" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="0.9" fill="#39D353">ALWAYS</text>
-<rect x="24" y="154" width="832" height="54" rx="11" fill="#161B22" stroke="#21262D"/>
-<rect x="24" y="154" width="4.5" height="54" rx="2.25" fill="#58A6FF"/>
-<circle cx="64" cy="181" r="14" fill="#58A6FF" fill-opacity="0.13"/>
-<g transform="translate(64,181)" stroke="#58A6FF" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-4.6,-6.5 L-8.6,-6.5 L-8.6,6.5 L-4.6,6.5"/><path d="M4.6,-6.5 L8.6,-6.5 L8.6,6.5 L4.6,6.5"/><path d="M3.2,-8.4 L-3.2,8.4"/></g>
-<text x="90" y="178" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#E6EDF3">No exploit code</text>
-<text x="90" y="196" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="12" fill="#8B949E">No payloads, no traffic generation, no C2 channel. Nothing to weaponise.</text>
-<rect x="793.0" y="172" width="55.0" height="18" rx="9" fill="#58A6FF" fill-opacity="0.14"/>
-<text x="820.5" y="184.6" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="0.9" fill="#58A6FF">NEVER</text>
-<rect x="24" y="220" width="832" height="54" rx="11" fill="#161B22" stroke="#21262D"/>
-<rect x="24" y="220" width="4.5" height="54" rx="2.25" fill="#F778BA"/>
-<circle cx="64" cy="247" r="14" fill="#F778BA" fill-opacity="0.13"/>
-<g transform="translate(64,247)" stroke="#F778BA" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="-4.4" cy="0" r="3.7"/><path d="M-0.7,0 L8.6,0"/><path d="M4.9,0 L4.9,4.2"/><path d="M7.6,0 L7.6,3"/></g>
-<text x="90" y="244" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#E6EDF3">No credential harvesting</text>
-<text x="90" y="262" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="12" fill="#8B949E">Never captures, cracks, replays or exfiltrates secrets and tokens.</text>
-<rect x="793.0" y="238" width="55.0" height="18" rx="9" fill="#F778BA" fill-opacity="0.14"/>
-<text x="820.5" y="250.6" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="0.9" fill="#F778BA">NEVER</text>
-<rect x="24" y="286" width="832" height="54" rx="11" fill="#161B22" stroke="#21262D"/>
-<rect x="24" y="286" width="4.5" height="54" rx="2.25" fill="#FFA657"/>
-<circle cx="64" cy="313" r="14" fill="#FFA657" fill-opacity="0.13"/>
-<g transform="translate(64,313)" stroke="#FFA657" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="0" r="6.4"/><path d="M0,-10.4 L0,-7.4 M0,7.4 L0,10.4 M-10.4,0 L-7.4,0 M7.4,0 L10.4,0"/><circle cx="0" cy="0" r="1.6" fill="#FFA657" stroke="none"/></g>
-<text x="90" y="310" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#E6EDF3">Authorised scope only</text>
-<text x="90" y="328" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="12" fill="#8B949E">Run it against systems you own or hold written permission for.</text>
-<rect x="793.0" y="304" width="55.0" height="18" rx="9" fill="#FFA657" fill-opacity="0.14"/>
-<text x="820.5" y="316.6" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="0.9" fill="#FFA657">YOURS</text>
-<rect x="24" y="352" width="832" height="54" rx="11" fill="#161B22" stroke="#21262D"/>
-<rect x="24" y="352" width="4.5" height="54" rx="2.25" fill="#D2A8FF"/>
-<circle cx="64" cy="379" r="14" fill="#D2A8FF" fill-opacity="0.13"/>
-<g transform="translate(64,379)" stroke="#D2A8FF" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="-7" y="-1.4" width="14" height="10" rx="2.4"/><path d="M-4.6,-1.4 L-4.6,-4.6 A4.6,4.6 0 0 1 4.6,-4.6 L4.6,-1.4"/><path d="M0,2.2 L0,4.6"/></g>
-<text x="90" y="376" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#E6EDF3">Findings stay local</text>
-<text x="90" y="394" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="12" fill="#8B949E">Output on your machine. No telemetry, no uploads, no phone home.</text>
-<rect x="793.0" y="370" width="55.0" height="18" rx="9" fill="#D2A8FF" fill-opacity="0.14"/>
-<text x="820.5" y="382.6" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="0.9" fill="#D2A8FF">LOCAL</text>
-<line x1="24" y1="434" x2="856" y2="434" stroke="#21262D"/>
-<text x="440.0" y="456" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica,Arial,sans-serif" font-size="11.5" letter-spacing="0.6" fill="#8B949E">Defensive by default  ·  explainable by design  ·  MIT licensed</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 486" width="880" height="486" role="img" aria-label="Ethics model of the tools on this profile">
+<title>Ethics model: read-only, no exploit code, no credential harvesting, authorised scope, findings stay local</title>
+<defs>
+<linearGradient id="rain" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2563EB"/><stop offset="25%" stop-color="#7C3AED"/><stop offset="50%" stop-color="#DB2777"/><stop offset="75%" stop-color="#F59E0B"/><stop offset="100%" stop-color="#0D9488"/></linearGradient>
+<clipPath id="round"><rect x="0" y="0" width="880" height="486" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+<rect x="0" y="0" width="880" height="486" fill="#FFFFFF"/>
+<rect x="0" y="0" width="880" height="7" fill="url(#rain)"/>
+<rect x="0.75" y="0.75" width="878.5" height="484.5" rx="15.5" fill="none" stroke="#E2E8F0"/>
+<text x="34" y="56" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#0F172A">Ethics model</text>
+<text x="34" y="78" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" fill="#475569">How every tool on this profile behaves, by rule.</text>
+<circle cx="700" cy="72" r="5.5" fill="#2563EB"/>
+<circle cx="722" cy="72" r="5.5" fill="#7C3AED"/>
+<circle cx="744" cy="72" r="5.5" fill="#DB2777"/>
+<circle cx="766" cy="72" r="5.5" fill="#F59E0B"/>
+<circle cx="788" cy="72" r="5.5" fill="#0D9488"/>
+<rect x="34" y="100" width="812" height="62" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+<path d="M45,100 h6 a11,11 0 0 1 11,11 v40 a11,11 0 0 1 -11,11 h-6 Z" fill="#2563EB"/>
+<circle cx="86" cy="131.0" r="15" fill="#2563EB" fill-opacity="0.13"/>
+<g transform="translate(86,131.0)" stroke="#2563EB" fill="#2563EB"><path d="M0,-8.5 L7,-5.4 L7,0.6 C7,5 3.2,8 0,9 C-3.2,8 -7,5 -7,0.6 L-7,-5.4 Z" fill="none" stroke-width="1.7"/><path d="M-3,0.3 L-0.7,2.7 L3.2,-1.6" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="116" y="127.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Read-only by design</text>
+<text x="116" y="145.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">Parses config and logs. Never sends a packet or opens a session.</text>
+<rect x="764.0" y="121.5" width="62.0" height="19" rx="9.5" fill="#2563EB" fill-opacity="0.13"/>
+<text x="795.0" y="135.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.9" text-anchor="middle" fill="#2563EB">ALWAYS</text>
+<rect x="34" y="170" width="812" height="62" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+<path d="M45,170 h6 a11,11 0 0 1 11,11 v40 a11,11 0 0 1 -11,11 h-6 Z" fill="#DC2626"/>
+<circle cx="86" cy="201.0" r="15" fill="#DC2626" fill-opacity="0.13"/>
+<g transform="translate(86,201.0)" stroke="#DC2626" fill="#DC2626"><path d="M-3.4,-6.6 L-7.4,-6.6 L-7.4,6.6 L-3.4,6.6" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.4,-6.6 L7.4,-6.6 L7.4,6.6 L3.4,6.6" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.6,-7.6 L-2.6,7.6" fill="none" stroke-width="1.7" stroke-linecap="round"/></g>
+<text x="116" y="197.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">No exploit code</text>
+<text x="116" y="215.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">No payloads, no traffic generation, no C2. Nothing to weaponise.</text>
+<rect x="771.0" y="191.5" width="55.0" height="19" rx="9.5" fill="#DC2626" fill-opacity="0.13"/>
+<text x="798.5" y="205.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.9" text-anchor="middle" fill="#DC2626">NEVER</text>
+<rect x="34" y="240" width="812" height="62" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+<path d="M45,240 h6 a11,11 0 0 1 11,11 v40 a11,11 0 0 1 -11,11 h-6 Z" fill="#7C3AED"/>
+<circle cx="86" cy="271.0" r="15" fill="#7C3AED" fill-opacity="0.13"/>
+<g transform="translate(86,271.0)" stroke="#7C3AED" fill="#7C3AED"><circle cx="-3.4" cy="0" r="3.4" fill="none" stroke-width="1.7"/><path d="M0.2,0 L7.6,0 M5.1,0 L5.1,3.4" fill="none" stroke-width="1.7" stroke-linecap="round"/></g>
+<text x="116" y="267.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">No credential harvesting</text>
+<text x="116" y="285.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">Never captures, cracks or exfiltrates secrets, keys or tokens.</text>
+<rect x="771.0" y="261.5" width="55.0" height="19" rx="9.5" fill="#7C3AED" fill-opacity="0.13"/>
+<text x="798.5" y="275.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.9" text-anchor="middle" fill="#7C3AED">NEVER</text>
+<rect x="34" y="310" width="812" height="62" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+<path d="M45,310 h6 a11,11 0 0 1 11,11 v40 a11,11 0 0 1 -11,11 h-6 Z" fill="#F59E0B"/>
+<circle cx="86" cy="341.0" r="15" fill="#F59E0B" fill-opacity="0.13"/>
+<g transform="translate(86,341.0)" stroke="#F59E0B" fill="#F59E0B"><circle cx="0" cy="0" r="6" fill="none" stroke-width="1.7"/><path d="M0,-9.4 L0,-6.6 M0,6.6 L0,9.4 M-9.4,0 L-6.6,0 M6.6,0 L9.4,0" fill="none" stroke-width="1.7" stroke-linecap="round"/><circle cx="0" cy="0" r="1.7" stroke="none"/></g>
+<text x="116" y="337.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Authorised scope only</text>
+<text x="116" y="355.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">Run it on systems you own or have written permission for.</text>
+<rect x="771.0" y="331.5" width="55.0" height="19" rx="9.5" fill="#F59E0B" fill-opacity="0.13"/>
+<text x="798.5" y="345.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.9" text-anchor="middle" fill="#F59E0B">YOURS</text>
+<rect x="34" y="380" width="812" height="62" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/>
+<path d="M45,380 h6 a11,11 0 0 1 11,11 v40 a11,11 0 0 1 -11,11 h-6 Z" fill="#0D9488"/>
+<circle cx="86" cy="411.0" r="15" fill="#0D9488" fill-opacity="0.13"/>
+<g transform="translate(86,411.0)" stroke="#0D9488" fill="#0D9488"><rect x="-6.6" y="-1" width="13.2" height="9" rx="2" fill="none" stroke-width="1.7"/><path d="M-4.2,-1 L-4.2,-3.6 A4.2,4.2 0 0 1 4.2,-3.6 L4.2,-1" fill="none" stroke-width="1.7" stroke-linecap="round"/></g>
+<text x="116" y="407.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Findings stay on your machine</text>
+<text x="116" y="425.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="12" fill="#475569">Local output only. No telemetry, no uploads, no phone home.</text>
+<rect x="771.0" y="401.5" width="55.0" height="19" rx="9.5" fill="#0D9488" fill-opacity="0.13"/>
+<text x="798.5" y="415.0" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.9" text-anchor="middle" fill="#0D9488">LOCAL</text>
+<line x1="34" y1="432" x2="846" y2="432" stroke="#E2E8F0"/>
+<text x="34" y="460" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#475569">Defensive · Explainable · MIT licensed · no network calls, no credentials, nothing to phone home</text>
+<text x="846" y="460" text-anchor="end" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#2563EB">by design</text>
+</g></svg>
