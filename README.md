@@ -170,6 +170,10 @@ Everything here is defensive and read-only: config auditors, log analysers and p
 There is no exploitation code, no traffic generation and no credential harvesting.
 Run them against systems you own or have written authorisation for. Findings stay on your machine.
 
+<p align="center">
+  <img width="100%" src="assets/ethics-chart.svg" alt="Ethics model: read-only by design, no exploit code, no credential harvesting, authorised scope only, findings stay local" />
+</p>
+
 Assessment work, collaboration, or a tool you want built? Open an issue on any repo or send a DM here on GitHub.
 
 <p align="center">
