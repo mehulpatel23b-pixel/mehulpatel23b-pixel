@@ -150,17 +150,16 @@ A finding you cannot explain is a finding nobody fixes. So each result looks lik
 ## ▸ Contribution depth
 
 <p align="center">
-  <img width="72%" src="https://raw.githubusercontent.com/mehulpatel23b-pixel/mehulpatel23b-pixel/main/profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph" />
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mehulpatel23b-pixel&theme=github_dark" alt="Profile details: contributions, repos, tenure" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/mehulpatel23b-pixel/mehulpatel23b-pixel/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" />
-  <img width="49%" src="https://raw.githubusercontent.com/mehulpatel23b-pixel/mehulpatel23b-pixel/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" />
+  <img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mehulpatel23b-pixel&theme=github_dark" alt="Repos per language" />
+  <img width="46%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mehulpatel23b-pixel&theme=github_dark" alt="Most commit language" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://raw.githubusercontent.com/mehulpatel23b-pixel/mehulpatel23b-pixel/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" />
-  <img width="49%" src="https://raw.githubusercontent.com/mehulpatel23b-pixel/mehulpatel23b-pixel/main/profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time" />
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mehulpatel23b-pixel&theme=github_dark&utcOffset=5.5" alt="Productive time of day, IST" />
 </p>
 
 ---
